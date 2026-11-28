@@ -1,0 +1,9 @@
+{
+  "name": "code-archaeology-healer",
+  "version": "1.0.0",
+  "description": "Lexical ES/CJS rot detector, transitive blast-radius analyzer, and reversible healer advisor (read-only).",
+  "skills": "./skills/",
+  "rules": "./rules/",
+  "mcpServers": "./mcp_config.json",
+  "logo": "./assets/logo.svg"
+}

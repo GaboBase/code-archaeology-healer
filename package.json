@@ -1,0 +1,17 @@
+{
+  "name": "code-archaeology-healer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lexical ES/CJS rot detector, transitive blast-radius analyzer, and reversible healer advisor (100% read-only).",
+  "type": "module",
+  "bin": {
+    "cah": "./bin/cah.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT"
+}
