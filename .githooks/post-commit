@@ -1,0 +1,2 @@
+#!/bin/sh
+exec node -e 'const p=require("node:path");const root=process.env.LOCALAPPDATA||p.join(process.env.USERPROFILE,"AppData","Local");require(p.join(root,"AgentTelemetry","adapters","git-post-commit.cjs"));'
